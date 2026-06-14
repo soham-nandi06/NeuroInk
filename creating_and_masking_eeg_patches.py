@@ -168,7 +168,7 @@ low_mask_ratio=0.25,
     return ranked_patches,patch_score,masked_patches,binary_mask
 
 def main():
-    rootdir="Data/Mat/"
+    rootdir="C:/Users/SOHAM NANDI/NeuroInk/Assignment_2/Data/mat/"
     data=dataloader(rootdir)
     model=BertModel.from_pretrained('bert-large-uncased')
     tokenizer=BertTokenizer.from_pretrained('bert-large-uncased')
@@ -199,16 +199,16 @@ def main():
         print(f"---------------{subject} done---------------")
         print("############################################")
 
-        with open("eeg_patches.pkl","wb") as f:
-            pickle.dump(eeg_patch_data,f)
+    with open("eeg_patches.pkl","wb") as f:
+        pickle.dump(eeg_patch_data,f)
 
-        print(".....EEG Patches Saved.....")
+    print(".....EEG Patches Saved.....")
 
-        with open("masked_eeg.pkl","wb") as f:
-            pickle.dump(results,f)
+    with open("masked_eeg.pkl","wb") as f:
+        pickle.dump(results,f)
 
-        print(".....Masked EEG Patches Saved.....")
+    print(".....Masked EEG Patches Saved.....")
 
     
-    if __name__=="main":
+if __name__=="__main__":
         main()

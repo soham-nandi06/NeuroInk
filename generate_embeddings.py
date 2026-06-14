@@ -49,5 +49,5 @@ def main():
     with open("eeg_embeddings.pkl" , "wb") as f:
         pickle.dump(output_embeddings,f)
 
-if __name__ == "main":
+if __name__ == "__main__":
     main()
